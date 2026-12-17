@@ -295,11 +295,17 @@ body.lock{overflow:hidden}
 #rc .c-uncle{--c:#8a5716;--cb:rgba(224,167,58,.22)}
 #rc .c-mouse{--c:#1f6b66;--cb:rgba(47,127,122,.13)}
 #rc .c-cow{--c:#b53a2e;--cb:rgba(241,169,160,.32)}
+#rc .c-mom{--c:#a8406e;--cb:rgba(214,110,150,.16)}
+#rc .c-goats,#rc .c-folk,#rc .c-pals{--c:#2f4fa8;--cb:rgba(47,79,168,.11)}
+#rc .c-seven,#rc .c-boy,#rc .c-mice{--c:#b0441c;--cb:rgba(214,90,40,.13)}
 #rc.dark .c-wolf{--c:#7fd0c7;--cb:rgba(127,208,199,.13)}
 #rc.dark .c-sheep,#rc.dark .c-uncle{--c:#f0c56a;--cb:rgba(224,167,58,.15)}
 #rc.dark .c-kids,#rc.dark .c-all{--c:#a9bcf5;--cb:rgba(169,188,245,.13)}
 #rc.dark .c-mouse{--c:#7fd0c7;--cb:rgba(127,208,199,.13)}
 #rc.dark .c-cow{--c:#f5b2a8;--cb:rgba(241,169,160,.15)}
+#rc.dark .c-mom{--c:#f2a6c4;--cb:rgba(242,166,196,.14)}
+#rc.dark .c-goats,#rc.dark .c-folk,#rc.dark .c-pals{--c:#a9bcf5;--cb:rgba(169,188,245,.13)}
+#rc.dark .c-seven,#rc.dark .c-boy,#rc.dark .c-mice{--c:#f3a98a;--cb:rgba(214,90,40,.18)}
 #rc.dark .c-hare{--c:#f0c56a;--cb:rgba(224,167,58,.15)}
 #rc.dark .c-jo{--c:#f3a98a;--cb:rgba(214,90,40,.18)}
 #rc.dark .c-pigs{--c:#f2a6c4;--cb:rgba(242,166,196,.14)}

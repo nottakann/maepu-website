@@ -1,0 +1,104 @@
+
+@font-face{font-family:"Kanit";font-weight:900;font-display:block;src:url("/nitan/fonts/Kanit-900-thai.woff2") format("woff2");unicode-range:U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;}
+@font-face{font-family:"Kanit";font-weight:900;font-display:block;src:url("/nitan/fonts/Kanit-900-latin.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:"Prompt";font-weight:800;font-display:block;src:url("/nitan/fonts/Prompt-800-thai.woff2") format("woff2");unicode-range:U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;}
+@font-face{font-family:"Prompt";font-weight:800;font-display:block;src:url("/nitan/fonts/Prompt-800-latin.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:"Mitr";font-weight:700;font-display:block;src:url("/nitan/fonts/Mitr-700-thai.woff2") format("woff2");unicode-range:U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;}
+@font-face{font-family:"Mitr";font-weight:700;font-display:block;src:url("/nitan/fonts/Mitr-700-latin.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:"Chonburi";font-weight:400;font-display:block;src:url("/nitan/fonts/Chonburi-400-thai.woff2") format("woff2");unicode-range:U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;}
+@font-face{font-family:"Chonburi";font-weight:400;font-display:block;src:url("/nitan/fonts/Chonburi-400-latin.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:"Pridi";font-weight:700;font-display:block;src:url("/nitan/fonts/Pridi-700-thai.woff2") format("woff2");unicode-range:U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;}
+@font-face{font-family:"Pridi";font-weight:700;font-display:block;src:url("/nitan/fonts/Pridi-700-latin.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:"Trirong";font-weight:900;font-display:block;src:url("/nitan/fonts/Trirong-900-thai.woff2") format("woff2");unicode-range:U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;}
+@font-face{font-family:"Trirong";font-weight:900;font-display:block;src:url("/nitan/fonts/Trirong-900-latin.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:"Chakra Petch";font-weight:700;font-display:block;src:url("/nitan/fonts/ChakraPetch-700-thai.woff2") format("woff2");unicode-range:U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;}
+@font-face{font-family:"Chakra Petch";font-weight:700;font-display:block;src:url("/nitan/fonts/ChakraPetch-700-latin.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:"Bai Jamjuree";font-weight:700;font-display:block;src:url("/nitan/fonts/BaiJamjuree-700-thai.woff2") format("woff2");unicode-range:U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;}
+@font-face{font-family:"Bai Jamjuree";font-weight:700;font-display:block;src:url("/nitan/fonts/BaiJamjuree-700-latin.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:"Fahkwang";font-weight:700;font-display:block;src:url("/nitan/fonts/Fahkwang-700-thai.woff2") format("woff2");unicode-range:U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;}
+@font-face{font-family:"Fahkwang";font-weight:700;font-display:block;src:url("/nitan/fonts/Fahkwang-700-latin.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:"Sriracha";font-weight:400;font-display:block;src:url("/nitan/fonts/Sriracha-400-thai.woff2") format("woff2");unicode-range:U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;}
+@font-face{font-family:"Sriracha";font-weight:400;font-display:block;src:url("/nitan/fonts/Sriracha-400-latin.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:"Itim";font-weight:400;font-display:block;src:url("/nitan/fonts/Itim-400-thai.woff2") format("woff2");unicode-range:U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;}
+@font-face{font-family:"Itim";font-weight:400;font-display:block;src:url("/nitan/fonts/Itim-400-latin.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:"Alfa Slab One";font-weight:400;font-display:block;src:url("/nitan/fonts/AlfaSlabOne-400-latin.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:"Bungee";font-weight:400;font-display:block;src:url("/nitan/fonts/Bungee-400-latin.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:"Titan One";font-weight:400;font-display:block;src:url("/nitan/fonts/TitanOne-400-latin.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+#root { position: relative; width: 100%; height: 100%; overflow: hidden; background: #f3ecdf; }
+#stage { position: absolute; inset: 0; overflow: hidden; }
+.scene { position: absolute; inset: 0; visibility: hidden; opacity: 0; }
+.sheet { position: absolute; will-change: transform; }
+.sheet.from-right { left: -60px; top: 0; width: 1980px; height: 1080px; transform-origin: 100% 50%; }
+.sheet.from-left { left: 0; top: 0; width: 1980px; height: 1080px; transform-origin: 0% 50%; }
+.sheet.from-top { left: 0; top: 0; width: 1920px; height: 1140px; transform-origin: 50% 0%; }
+.sheet.from-bottom { left: 0; top: -60px; width: 1920px; height: 1140px; transform-origin: 50% 100%; }
+.edge-shadow { position: absolute; }
+.lead-left { left: -46px; top: 0; width: 56px; height: 100%; background: linear-gradient(to left, rgba(60, 40, 20, 0.34), rgba(60, 40, 20, 0)); }
+.lead-right { right: -46px; top: 0; width: 56px; height: 100%; background: linear-gradient(to right, rgba(60, 40, 20, 0.34), rgba(60, 40, 20, 0)); }
+.lead-top { top: -46px; left: 0; height: 56px; width: 100%; background: linear-gradient(to top, rgba(60, 40, 20, 0.34), rgba(60, 40, 20, 0)); }
+.lead-bottom { bottom: -46px; left: 0; height: 56px; width: 100%; background: linear-gradient(to bottom, rgba(60, 40, 20, 0.34), rgba(60, 40, 20, 0)); }
+.fiber { position: absolute; inset: 0; background: #fbf7ee; }
+.paper { position: absolute; inset: 0; overflow: hidden; }
+.paper > img.bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+img.bg.flip { transform: scaleX(-1); }
+.frame { position: absolute; width: 1920px; height: 1080px; }
+.from-right .frame { left: 60px; top: 0; }
+.from-left .frame, .from-top .frame { left: 0; top: 0; }
+.from-bottom .frame { left: 0; top: 60px; }
+.cam { position: absolute; inset: 0; transform-origin: 50% 55%; }
+.shake { position: absolute; inset: 0; }
+.obj { position: absolute; }
+.pop { position: relative; will-change: transform; }
+.sway { position: relative; }
+img.cut { display: block; width: 100%; height: auto; filter: drop-shadow(0 9px 7px rgba(74, 48, 22, 0.3)) drop-shadow(0 2px 1.5px rgba(0, 0, 0, 0.2)); }
+img.cut.flip { transform: scaleX(-1); }
+.ransom { position: absolute; display: flex; flex-direction: column; align-items: center; }
+.ransom-row { display: flex; align-items: center; justify-content: center; flex-wrap: nowrap; }
+.ransom-gap { display: inline-block; height: 10px; }
+.tile { display: inline-flex; align-items: center; justify-content: center; padding: 0.22em 0.12em 0 0.12em; line-height: 1; border-radius: 4px; box-shadow: 2px 5px 4px rgba(74, 48, 22, 0.34), 0 1px 1px rgba(0, 0, 0, 0.2); }
+.polka { background: #d9483b radial-gradient(circle, #fbf7ee 19%, transparent 21%) 0 0 / 22px 22px; }
+.gridpaper { background-color: #eef2fb; background-image: linear-gradient(#9fb3e0 1px, transparent 1px), linear-gradient(90deg, #9fb3e0 1px, transparent 1px); background-size: 14px 14px; }
+.brush { position: absolute; font-family: "Sriracha"; font-weight: 400; line-height: 1.5; }
+.brush-line { position: relative; display: inline-block; }
+.underline { position: absolute; left: -3%; width: 106%; bottom: -0.2em; height: 0.45em; overflow: visible; }
+.underline path { fill: none; stroke: #d9483b; stroke-width: 6; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; }
+.tagobj { width: auto; }
+.tag { position: relative; display: inline-block; font-family: "Itim"; font-weight: 400; color: #2b2622; background: #f3ecdf; padding: 0.2em 0.6em 0.12em; border-radius: 6px; white-space: nowrap; line-height: 1.25; box-shadow: 0 7px 6px rgba(74, 48, 22, 0.28), 0 1px 1px rgba(0, 0, 0, 0.18); }
+.tape { position: absolute; top: -0.34em; left: 50%; width: 2em; height: 0.66em; margin-left: -1em; transform: rotate(-5deg); opacity: 0.92; }
+.doodle { position: absolute; overflow: visible; }
+.doodle path { stroke-dasharray: 1; stroke-dashoffset: 1; stroke-linecap: round; stroke-linejoin: round; }
+.confetti { position: absolute; opacity: 0; border-radius: 2px; }
+.scrap { position: absolute; width: 28px; height: 20px; background: #fbf7ee; opacity: 0; clip-path: polygon(0 20%, 40% 0, 100% 30%, 85% 100%, 20% 85%); }
+.polaroid { position: relative; background: #fbf7ee; padding: 22px 22px 88px; box-shadow: 0 10px 9px rgba(74, 48, 22, 0.3), 0 2px 2px rgba(0, 0, 0, 0.2); }
+.polaroid .photo { position: relative; width: 100%; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+.polaroid .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.polaroid .tape { font-size: 70px; top: -0.3em; }
+.qrcard { background: #fbf7ee; padding: 16px; border-radius: 10px; box-shadow: 0 9px 8px rgba(74, 48, 22, 0.3); }
+.qr { display: block; width: 100%; height: auto; shape-rendering: crispEdges; }
+.signtext { position: absolute; display: flex; align-items: center; justify-content: center; font-family: "Kanit"; font-weight: 900; color: #2b2622; line-height: 1; padding-top: 0.12em; white-space: nowrap; }
+#vignette { position: absolute; inset: 0; pointer-events: none; z-index: 100; background: radial-gradient(ellipse 75% 80% at 50% 50%, rgba(0, 0, 0, 0) 58%, rgba(92, 56, 22, 0.26) 100%); }
+#flash { position: absolute; inset: 0; background: #fffaf0; opacity: 0; z-index: 101; pointer-events: none; }
+#tint { position: absolute; inset: 0; opacity: 0; z-index: 99; pointer-events: none; mix-blend-mode: multiply; }
+.thought { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; filter: drop-shadow(0 8px 7px rgba(74, 48, 22, 0.25)); }
+.bubble-dot { position: absolute; border-radius: 50%; background: #fbf7ee; border: 3px solid #3a332c; box-shadow: 0 5px 5px rgba(74, 48, 22, 0.22); }
+.speech { position: relative; display: inline-block; font-family: "Sriracha"; font-weight: 400; color: #2b2622; background: #fbf7ee; border: 4px solid #2b2622; border-radius: 40px; padding: 0.18em 0.7em 0.22em; white-space: nowrap; line-height: 1.35; box-shadow: 0 9px 8px rgba(74, 48, 22, 0.28); }
+.speech::after { content: ""; position: absolute; bottom: -34px; right: 70px; width: 40px; height: 40px; background: #fbf7ee; border-right: 4px solid #2b2622; border-bottom: 4px solid #2b2622; transform: skewX(30deg) rotate(45deg); }
+.speech.tail-left::after { right: auto; left: 70px; transform: skewX(-30deg) rotate(45deg); }
+.chat { position: relative; display: inline-block; font-family: "Kanit"; font-weight: 900; color: #fbf7ee; background: #7c8a3c; border-radius: 38px 38px 38px 8px; padding: 0.12em 0.6em 0.16em; line-height: 1.2; letter-spacing: 0.06em; box-shadow: 0 8px 7px rgba(74, 48, 22, 0.28); }
+.chat.right { background: #2f7f7a; border-radius: 38px 38px 8px 38px; }
+.raindrop { position: absolute; width: 5px; border-radius: 4px; background: linear-gradient(to bottom, rgba(251, 247, 238, 0), rgba(251, 247, 238, 0.85)); opacity: 0; }
+.route { position: absolute; overflow: visible; pointer-events: none; }
+.route-dash { fill: none; stroke: #d9483b; stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 2 26; }
+.rays { position: absolute; overflow: visible; }
+.stamp { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 10px double; border-radius: 50%; font-family: "Kanit"; font-weight: 900; line-height: 1.05; text-align: center; background: rgba(251, 247, 238, 0.88); }
+.stamp-top { font-size: 0.8em; }
+.stamp-bottom { font-size: 1.15em; }
+.rosette { display: block; width: 100%; height: auto; overflow: visible; filter: drop-shadow(0 8px 6px rgba(74, 48, 22, 0.3)); }
+.rosette-text { position: absolute; display: flex; align-items: center; justify-content: center; text-align: center; font-family: "Kanit"; font-weight: 900; color: #2b2622; line-height: 1.1; }
+.card { position: relative; background: #f3ecdf; border-radius: 18px; padding: 34px 30px 30px; box-shadow: 0 12px 10px rgba(74, 48, 22, 0.3), 0 2px 2px rgba(0, 0, 0, 0.18); text-align: center; font-family: "Itim"; color: #2b2622; }
+.card .card-title { font-size: 58px; line-height: 1.2; }
+.card .card-sub { font-size: 40px; color: #7c8a3c; margin-top: 10px; }
+.card .qrcard { display: inline-block; width: 300px; margin-top: 18px; box-shadow: none; border: 4px solid #2b2622; }
+.card .tape { font-size: 70px; }
+img.cut.photo-cut { filter: drop-shadow(0 0 0 #fbf7ee) drop-shadow(5px 0 0 #fbf7ee) drop-shadow(-5px 0 0 #fbf7ee) drop-shadow(0 5px 0 #fbf7ee) drop-shadow(0 -5px 0 #fbf7ee) drop-shadow(0 12px 9px rgba(74, 48, 22, 0.32)); }
